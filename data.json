@@ -1,0 +1,158 @@
+{
+  "movies": [
+    {
+      "title": "venom the last dance",
+      "slug": "venom-the-last-dance-2",
+      "description": "0788555529",
+      "releaseYear": 2026,
+      "_img": "assets/uploads/0b97e8bc-35e8-4093-b823-588b784325bc.png"
+    },
+    {
+      "title": "Inkundura",
+      "slug": "inkundura",
+      "description": "When a cargo convoy vanishes on a mountain road, a former sports star takes the wheel to bring everyone back. The chase that follows tests her reflexes, her loyalty, and the limits of a borrowed engine.",
+      "releaseYear": 2025,
+      "_img": "/samples/movie-08-poster.svg"
+    },
+    {
+      "title": "Urugo Rwiza",
+      "slug": "urugo-rwiza",
+      "description": "A retired cook accidentally enters a neighbourhood cooking contest against her own daughter. The resulting kitchen chaos turns a small rivalry into a hilarious lesson about pride, recipes, and forgiveness.",
+      "releaseYear": 2023,
+      "_img": "/samples/movie-05-poster.svg"
+    },
+    {
+      "title": "Amabanga y'Ubusuku",
+      "slug": "amabanga-y-ubusuku",
+      "description": "A night-shift radio host starts receiving calls from a voice that predicts tomorrow's headlines. When the forecasts turn personal, she must decide which voices in the dark can still be trusted.",
+      "releaseYear": 2024,
+      "_img": "/samples/movie-03-poster.svg"
+    },
+    {
+      "title": "Ijwi rya Kure",
+      "slug": "ijwi-rya-kure",
+      "description": "An isolated listening station picks up a signal from a future that has not happened yet. The engineer who decodes it discovers that every answer costs a memory, and the message is addressed specifically to her.",
+      "releaseYear": 2026,
+      "_img": "/samples/movie-04-poster.svg"
+    },
+    {
+      "title": "Icyizere cya Ejo",
+      "slug": "icyizere-cya-ejo",
+      "description": "A florist and a bus driver keep meeting at the same rainy stop without ever exchanging names. Over one impossible week, small acts of kindness become the bravest thing either of them has done.",
+      "releaseYear": 2021,
+      "_img": "/samples/movie-07-poster.svg"
+    },
+    {
+      "title": "THE BUCKET LIST",
+      "slug": "the-bucket-list",
+      "description": "0793551215",
+      "releaseYear": 2019,
+      "_img": "assets/uploads/ef585834-8254-4f34-bfb8-ce334287d876.png"
+    },
+    {
+      "title": "WEELS ON MEALS",
+      "slug": "weels-on-meals",
+      "description": "UYISHAKANYANDIKIRA BRO WHAT APP 0793551215",
+      "releaseYear": 1984,
+      "_img": "assets/uploads/e26219e5-1b0b-474a-b709-3ce3bda49371.png"
+    },
+    {
+      "title": "Gemini Man",
+      "slug": "gemini-man",
+      "description": "Gemini Man is a 2019 American science fiction action thriller film directed by Ang Lee and starring Will Smith in a dual role. The story follows Henry Brogan, an elite, aging government assassin who decides to retire after a lifetime of high-stakes missions. However, his plans for peace are shattered when he suddenly becomes the target of a mysterious, relentless operative who seems able to predict his every move. Henry soon discovers the shocking truth: his pursuer is a younger, faster, cloned version of himself, created by a covert agency led by his former superior, Clay Varris (Clive Owen). Teaming up with fellow agent Danny Zakarweski (Mary Elizabeth Winstead), Henry must outsmart his own younger self to uncover the conspiracy behind his creation and survive.",
+      "releaseYear": 2019,
+      "_img": "assets/uploads/a8e2ee58-68ff-44a5-949f-636dedaa2c99.jpg"
+    },
+    {
+      "title": "Inzira y'Izuba",
+      "slug": "inzira-y-izuba",
+      "description": "Two estranged siblings inherit a battered bicycle and a promise to reach the coast before the rains. Their journey crosses imagined valleys and forgotten markets, teaching them that the road home is rarely the shortest one.",
+      "releaseYear": 2025,
+      "_img": "/samples/movie-02-poster.svg"
+    },
+    {
+      "title": "The call of the wild",
+      "slug": "the-call-of-the-wild",
+      "description": "The Call of the Wild is a 2020 adventure drama film directed by Chris Sanders and starring Harrison Ford, based on Jack London's classic 1903 novel. Set during the 1890s Klondike Gold Rush, the story follows Buck, a big-hearted, domesticated Saint Bernard–Scotch Collie mix whose blissful life in California is turned upside down when he is stolen and sold into the harsh life of a sled dog in the Alaskan Yukon. Navigating brutal weather, dangerous terrain, and cruel masters, Buck eventually finds a deep bond with John Thornton (Harrison Ford), a grieving loner seeking peace in the wilderness. Together, they embark on an unforgettable journey of survival, loyalty, and self-discovery as Buck answers the primal call of his wild ancestors.",
+      "releaseYear": 2020,
+      "_img": "assets/uploads/6991d807-c8a0-4a3a-af3b-3c3a9ff6f165.jpg"
+    },
+    {
+      "title": "Addicted",
+      "slug": "addicted",
+      "description": "Addicted is a 2014 American erotic psychological thriller film directed by Bille Woodruff and starring Sharon Leal, Boris Kodjoe, and William Levy. Based on Zane's novel, it centers on Zoe Reynard, a gallery owner with a loving husband and thriving career who secretly battles compulsive infidelity and addiction. When her hidden affairs threaten to destroy her family and ruin everything she has built, she is forced to confront the truth behind her behavior and fight for her recovery.",
+      "releaseYear": 2014,
+      "_img": "assets/uploads/6f18f078-fb31-41f3-946b-a343b3fda267.jpg"
+    },
+    {
+      "title": "Umucyo wa Mbere",
+      "slug": "umucyo-wa-mbere",
+      "description": "A young cartographer returns to the hills of her childhood and finds a map that nobody remembers drawing. As she follows its impossible markings, a quiet family secret becomes the key to saving her village's only school.",
+      "releaseYear": 2026,
+      "_img": "/samples/movie-01-poster.svg"
+    },
+    {
+      "title": "CHOTE MIYAN  BADE MIYAN",
+      "slug": "chote-miyan-bade-miyan",
+      "description": "Bade Miyan Chote Miyan is a 2024 Indian Hindi-language action thriller film directed by Ali Abbas Zafar and starring Akshay Kumar and Tiger Shroff. The story follows two elite, polar-opposite soldiers who must set aside their differences and join forces to stop a masked mastermind named Kabir (Prithviraj Sukumaran) from unleashing advanced artificial intelligence weapons to destabilize India's national security. Packed with high-octane ground and aerial stunts, futuristic military tech, espionage, and explosive combat, the film delivers an intense, fast-paced cinematic ride.",
+      "releaseYear": 2024,
+      "_img": "assets/uploads/5c2bb829-a1e9-4d0b-b8ce-d7faa1f9963b.jpg"
+    },
+    {
+      "title": "THE POPE'S EXORCIST",
+      "slug": "the-pope-s-exorcist",
+      "description": "🎬 **THE POPE'S EXORCIST (2023)**\r\n\r\nInspired by the actual files of Father Gabriele Amorth, the Vatican's chief exorcist, this terrifying supernatural horror follows a priest who investigates a young boy's mysterious possession. As he uncovers a dark secret hidden for centuries, he faces a powerful demonic force that threatens not only the boy but the entire Church.\r\n\r\nPrepare yourself for a terrifying journey filled with demons, dark secrets, suspense, and supernatural horror. 😈🔥\r\n\r\n**Genre:** Horror, Thriller, Mystery  \r\n**Release Year:** 2023  \r\n**Duration:** 1h 43min  \r\n**Quality:** HD\r\n\r\n👻 **Watch Now… If You Dare!**",
+      "releaseYear": 2023,
+      "_img": "assets/uploads/edb2aa43-b156-46e8-98ba-57f28075b532.jpg"
+    },
+    {
+      "title": "Odyssey",
+      "slug": "odyssey",
+      "description": "0793551215",
+      "releaseYear": 2026,
+      "_img": "assets/uploads/b5ccbfb0-1f67-4ea7-9eac-9a52fe6c81f2.png"
+    },
+    {
+      "title": "G 20",
+      "slug": "g-20",
+      "description": "G20 is an action thriller film directed by Patricia Riggen and starring Viola Davis as U.S. President Danielle Sutton. When the G20 summit in Cape Town, South Africa, comes under siege by heavily armed terrorists, President Sutton becomes their prime target. Evading capture, she must use her sharp wits, leadership skills, and military background to outmaneuver the attackers, protect her family, and save fellow world leaders from a global crisis.",
+      "releaseYear": 2025,
+      "_img": "assets/uploads/36ddbae8-39af-417e-a6a0-06edbf4bb0b2.jpg"
+    },
+    {
+      "title": "Hidden strike",
+      "slug": "hidden-strike",
+      "description": "🎬 **HIDDEN STRIKE (2023)**\r\n\r\nWhen a group of armed mercenaries attacks an oil refinery in Baghdad, two elite soldiers are assigned to escort a group of civilians to safety along the dangerous Highway of Death. Facing deadly enemies, explosive ambushes, and unexpected challenges, they must work together to complete their mission.\r\n\r\nStarring Jackie Chan and John Cena, this action-packed adventure delivers spectacular fights, hilarious moments, powerful explosions, and non-stop excitement! 💥🔥\r\n\r\n**Genre:** Action, Adventure, Comedy, Thriller  \r\n**Release Year:** 2023  \r\n**Duration:** 1h 42min  \r\n**Quality:** HD\r\n\r\n🚀 **Watch Now and Enjoy the Action!**",
+      "releaseYear": 2023,
+      "_img": "assets/uploads/942360ff-1791-4939-a48c-ad969fffaf5d.jpg"
+    },
+    {
+      "title": "BLANK CHECK",
+      "slug": "blank-check",
+      "description": "**Blank Check (1994)**\r\n\r\nWhat would you do if you suddenly had one million dollars? 🍿\r\n\r\nPreston Waters is an ordinary 11-year-old boy whose life changes dramatically after receiving a blank check from a wealthy businessman following an unexpected accident. Preston fills in the check for $1,000,000 and suddenly becomes a millionaire!\r\n\r\nHe buys a luxurious mansion, expensive cars, and enjoys a lifestyle most adults can only dream of. But living like a millionaire isn't as easy as it seems, especially when dangerous people start looking for him.\r\n\r\nGet ready for an exciting family comedy full of adventure, laughter, surprises, and unforgettable moments!\r\n\r\n**Genre:** Comedy, Family, Adventure  \r\n**Release Year:** 1994  \r\n**Rating:** PG",
+      "releaseYear": 1981,
+      "_img": "assets/uploads/3f82cc13-396d-4b47-ab57-44a77add298f.png"
+    },
+    {
+      "title": "Xxx  The return of xunder cage",
+      "slug": "xxx-the-return-of-xunder-cage",
+      "description": "xXx: Return of Xander Cage ni filime y'imirwano n'ubutasi (action & spy thriller) yasohotse mu mwaka wa 2017, iyobowe na D. J. Caruso kandi ikayoborwamo na Vin Diesel mu mwanya wa Xander Cage. Nyuma y'igihe kinini asa n'uwapfuye ariko yaragiye mu bwihisho, Xander Cage asubizwa mu bikorwa by'ubutasi n'umukozi wa leta witwa Augustus Gibbons (Samuel L. Jackson) kugira ngo asubizeho igikoresho gikomeye kandi giteye akaga cyitwa \"Pandora's Box\" gishobora guhindurwa intwaro y'amasasu n'ibyogajuru. Ahuza imbaraga n'itsinda rishya ry'abarwanyi b'abahanga bafite amayeri adasanzwe, mu gihe bahanganye n'ikindi gitsinda cy'abanyabwenge mu bikorwa by'ibanga kiyobowe na Xiang (Donnie Yen). Filime irangwa n'amashusho y'ibirere, imirwano yihuse, amakimbirane hagati y'abakozi b'ibanga, n'uburyo budasanzwe bwo gukora ibikorwa biteye amatsiko.",
+      "releaseYear": 2017,
+      "_img": "assets/uploads/b25ce0d2-f5e6-41ed-9549-f4acfa51e119.jpg"
+    },
+    {
+      "title": "Umurage w'Imisozi",
+      "slug": "umurage-w-imisozi",
+      "description": "This gentle documentary follows three generations of a fictional farming family as they tend the same terraced hillside. Their stories reveal how patience, tools, and songs carry a landscape forward.",
+      "releaseYear": 2022,
+      "_img": "/samples/movie-06-poster.svg"
+    },
+    {
+      "title": "Assassin creed",
+      "slug": "assassin-creed",
+      "description": "0793551215",
+      "releaseYear": 2017,
+      "_img": "assets/uploads/d591c78e-57dc-4379-8e9a-7968fdb2d6ee.png"
+    }
+  ]
+}
